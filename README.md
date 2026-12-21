@@ -4,7 +4,7 @@ straight forward
 
 [![Build](https://github.com/Boxur/axon/actions/workflows/documentation.yml/badge.svg)](https://github.com/boxur/axon/actions)
 [![Documentation](https://img.shields.io/badge/docs-online-blue)](https://axon.documentation.boxur.org/)
-[![License](https://img.shields.io/github/license/boxur/axon)](https://github.com/Boxur/axon/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![Top Language](https://img.shields.io/github/languages/top/boxur/axon)](https://github.com/boxur/axon)
 
 ## Features
